@@ -393,6 +393,3 @@ da
 das
 das
 das
-
-
-dadas
