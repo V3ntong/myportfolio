@@ -386,11 +386,5 @@ Manual browser checks (headless Chrome via CDP) at `1920×1080`, `1536×864`, an
 - Verified 
 ext build passes with no new warnings.
 
-dasdsa
-das
-das
-das
-das
-d
-asd
+
 
